@@ -30,6 +30,7 @@ The language counts show "you may" 2, "you can" 3, "you must" 1, "choose / chose
 - `terms_and_conditions.html`: the story, exported from Twine (Build > Publish to File).
 - `twine_map.py`: reads a Twine HTML export, prints its structure and language counts, and draws the map.
 - `terms_map.png`: the map the script produces.
+- `pilot_gephi_sized.png`: the same graph drawn in Gephi. Dot size shows how many arrows point in, so Accepted is the largest.
 
 ## How to run
 
